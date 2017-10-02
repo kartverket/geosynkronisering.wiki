@@ -20,6 +20,10 @@ https://www.microsoft.com/en-us/download/details.aspx?id=17876
 
 Extract the zip-file and navigate to the Debug-folder
 
+# Configuration
+
+## Subscriber
+
 Run Kartverket.Geosynkronisering.Subscriber.exe
 
 Open the "Get ProviderDataset"-tab
