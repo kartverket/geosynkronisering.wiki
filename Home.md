@@ -28,6 +28,10 @@ Create your workspace and service
 
 http://download.deegree.org/documentation/3.3.20/html/
 
+A nice tool for creating featureStores and sql from xsd:
+
+https://github.com/JuergenWeichand/deegree-cli-utility
+
 ## Subscriber
 
 Run Kartverket.Geosynkronisering.Subscriber.exe
