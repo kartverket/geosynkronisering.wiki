@@ -22,6 +22,12 @@ Extract the zip-file and navigate to the Debug-folder
 
 # Configuration
 
+## Deegree
+
+Create your workspace and service
+
+http://download.deegree.org/documentation/3.3.20/html/
+
 ## Subscriber
 
 Run Kartverket.Geosynkronisering.Subscriber.exe
