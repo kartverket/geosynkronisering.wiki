@@ -1,6 +1,10 @@
 # Download
 https://1drv.ms/f/s!AhXZBT_3txGjgkCFBevOkidL3AmT
 
+# Tools
+Handy tool for editing Sql Server Compact files (use the 4.0 version):
+https://github.com/ErikEJ/SqlCeToolbox/releases
+
 # Installation
 ## Deegree
 ### Standalone
