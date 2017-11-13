@@ -1,3 +1,4 @@
+![](http://www.geosynkronisering.no/images/synk.png)
 # Installation
 ## Deegree
 ### Standalone
