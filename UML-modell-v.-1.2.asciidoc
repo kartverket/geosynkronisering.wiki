@@ -4,5 +4,5 @@ https://cdn.rawgit.com/kartverket/geosynkronisering/version1.2_dev/uml/HTML/inde
 https://rawgit.com/kartverket/geosynkronisering/version1.2_dev/uml/HTML/index.htm
 
 Denne virker ikke foreløbig
-
+<!-- Write your comments here -->
 
