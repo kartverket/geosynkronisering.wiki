@@ -1,11 +1,11 @@
 ## Nye metoder:
-* GetPrecision
+* GetPrecision:
   Returnerer antall desimaler, toleransen og EPSG-koden til koordinatene for gjeldende datasett
-* GetDatasetVersion
+* GetDatasetVersion:
   Spør etter datasettets versjon.Gjør at abonnenten kan finne ut om den må tømme og starte på nytt.
-* OrderChangelog2
+* OrderChangelog2:
   Bestiller endringslogg for et datasett med datasetVersion. Returnerer -1 ved feil datasetVersion.
-* SendReport
+* SendReport:
   Send rapport fra abonnent til tilbyder dersom det oppstår en feil på abonnenten
 
 ## Utviklingsverktøy:
