@@ -9,5 +9,5 @@
   Send rapport fra abonnent til tilbyder dersom det oppstår en feil på abonnenten
 
 ## Utviklingsverktøy:
-Visual Studio 2017
-.NET Framevork 4.6.2 (for å støtte TLS 1.2)
+* Visual Studio 2017
+* .NET Framevork 4.6.2 (for å støtte TLS 1.2)
