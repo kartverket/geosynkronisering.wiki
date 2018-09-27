@@ -1,4 +1,4 @@
-# Nye metoder:
+## Nye metoder:
 * GetPrecision
 * * Returnerer antall desimaler, toleransen og EPSG-koden til koordinatene for gjeldende datasett
 * GetDatasetVersion
@@ -8,6 +8,6 @@
 * SendReport
 * * Send rapport fra abonnent til tilbyder dersom det oppstår en feil på abonnenten
 
-# Utviklingsverktøy:
+## Utviklingsverktøy:
 Visual Studio 2017
 .NET Framevork 4.6.2 (for å støtte TLS 1.2)
