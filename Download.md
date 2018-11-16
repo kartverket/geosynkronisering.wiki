@@ -1,1 +1,3 @@
-https://1drv.ms/f/s!AhXZBT_3txGjgkCFBevOkidL3AmT
+Files are now under releases:
+
+https://github.com/kartverket/geosynkronisering/releases
