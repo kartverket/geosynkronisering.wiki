@@ -26,4 +26,4 @@ Lage scriptet test.sql:
 C:\testSQLCompact2SQlite\NyTest>_ExportSqlCe40.exe "Data Source=C:\testSQLCompact2SQlite\nytest\geosyncDB.sdf" test.sql sqlite_
 
 Import inn i ny sqlite base geosyncDB.db:
-_sqlite3 geosyncDBtest.db < test.sql_
+_sqlite3 geosyncDB.db < test.sql_
