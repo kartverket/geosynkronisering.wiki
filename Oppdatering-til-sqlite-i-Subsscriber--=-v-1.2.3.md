@@ -11,6 +11,7 @@ SQL Server Compact to SQLite:
 _In order to create a SQLite database for the script file created (c:\temp\nwlite.sql), you can use the sqlite3.exe command line utility like so: sqlite3 nwlite.db < nwlite.sql_
 
 **Eksempel:**
+
 Kopier inn følgende på samme mappe (i dette eksempelet NyTest):
 Program:
 ExportSqlCe40.exe
