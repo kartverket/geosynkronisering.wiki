@@ -13,11 +13,13 @@ _In order to create a SQLite database for the script file created (c:\temp\nwlit
 **Eksempel:**
 
 Kopier inn følgende på samme mappe (i dette eksempelet NyTest):
+
 Program:
 ExportSqlCe40.exe
 sqldiff.exe
 sqlite3.exe
 sqlite3_analyzer.exe
+
 SQL server compact database:
 geosyncDB.sdf
 
