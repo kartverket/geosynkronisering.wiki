@@ -1,4 +1,4 @@
-I versjon 1.2.3 ble abonnenten sin subscriber database endret til SQLite fra SQL server Compact.
+I versjon 1.2.3 ble abonnenten sin subscriber database endret til SQLite fra SQL Server Compact.
 
 Konvertering skjer på følgende måte:
 
