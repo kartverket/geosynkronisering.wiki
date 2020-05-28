@@ -2,8 +2,8 @@ I versjon 1.2.3 ble abonnenten sin subscriber database endret til SQLite fra SQL
 
 Konvertering skjer på følgende måte:
 
-Last ned fra SQLite Download Page [https://sqlite.org/download.html](https://sqlite.org/download.html):
-sqlite-tools-win32-x86-3310100.zip
+Last ned sqlite-tools-win32-x86-3310100.zip fra SQLite Download Page [https://sqlite.org/download.html](https://sqlite.org/download.html):
+
 _A bundle of command-line tools for managing SQLite database files, including the command-line shell program, the sqldiff.exe program, and the sqlite3_analyzer.exe program._
 
 SQL Server Compact to SQLite:
